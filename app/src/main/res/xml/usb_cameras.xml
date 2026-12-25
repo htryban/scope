@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Anything with a USB video class stream (14 = video, 2 = streaming), whatever the brand. -->
+    <usb-device class="14" subclass="2" />
+    <!-- Scopes that speak their own protocol (com.useeplus.protocol), sold under many brands. -->
+    <usb-device manufacturer-name="Geek szitman" />
+    <usb-device vendor-id="11491" product-id="14376" />
+    <usb-device vendor-id="809" product-id="8226" />
+</resources>
