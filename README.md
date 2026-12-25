@@ -1,3 +1,5 @@
+<img src="docs/icon.png" width="128" alt="Scope icon">
+
 # Scope
 
 A USB borescope viewer for Android phones, foldables and tablets.
